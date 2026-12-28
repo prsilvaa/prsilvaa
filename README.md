@@ -44,7 +44,7 @@
         <td><strong>IoT Security</strong></td>
         <td>RPL routing, Decreased Rank attack simulation, Network performance analysis, PDR and power consumption evaluation</td>
         <td>Contiki 3.0, Cooja Simulator, RPL, OF0, Python</td>
-        <td><a href="https://github.com/prsilvaa/IoT_security">IoT Analisy</a></td>
+        <td><a href="https://github.com/prsilvaa/IoT_securityy">IoT Analisys</a></td>
    </tr> 
     <tr>
         <td><strong>OS Forensics</strong></td>
