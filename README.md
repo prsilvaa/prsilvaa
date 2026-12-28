@@ -41,6 +41,18 @@
         <td><a href="https://github.com/prsilvaa/Splunk">Splunk</a></td>
     </tr>
     <tr>
+        <td><strong>IoT Security</strong></td>
+        <td>RPL routing, Decreased Rank attack simulation, Network performance analysis, PDR and power consumption evaluation</td>
+        <td>Contiki 3.0, Cooja Simulator, RPL, OF0, Python</td>
+        <td><a href="https://github.com/prsilvaa/iot_security">IoT</a></td>
+   </tr> 
+    <tr>
+        <td><strong>OS Forensics</strong></td>
+        <td>Digital evidence analysis, Deleted file recovery, System artefact examination, Timeline reconstruction, Steganography investigation</td>
+        <td>Magnet AXIOM, Autopsy, FTK Imager, Windows 11, Android Forensics</td>
+        <td><a href="https://github.com/prsilvaa/os_forensics">OS Forensics</a></td>
+   </tr>
+    <tr>
         <td><strong>Server Administration</strong></td>
         <td>Server setup, User management, Network configuration, Task automation</td>
         <td>Windows Server, PowerShell, Active Directory, Group Policy</td>
