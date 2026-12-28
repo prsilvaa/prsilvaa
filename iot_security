@@ -1,0 +1,37 @@
+# OS Forensics: Digital Evidence Analysis
+
+## Project Objective
+
+The objective of this project was to conduct a digital forensic investigation involving Windows 11, USB storage and Android devices. The investigation focused on identifying, recovering and analysing digital evidence, including deleted files, communications, system artefacts and concealed information. The project involved examining forensic disk images, reconstructing activity timelines and evaluating evidence to establish potential links between individuals and suspicious activities.
+
+## Tools Used
+
+- Magnet AXIOM for forensic examination and artefact analysis.
+- Autopsy for analysing forensic images and recovering digital evidence.
+- FTK Imager for examining and verifying forensic disk images.
+- Windows 11 for operating system artefact investigation.
+- Android forensic images for mobile device evidence analysis.
+- E01 forensic images for evidence acquisition and examination.
+- Steganography analysis for identifying concealed information within image files.
+
+## Skills Gained
+
+This project strengthened my abilities in digital evidence acquisition and analysis, operating system forensics, deleted file recovery, artefact examination and timeline reconstruction. I also developed skills in identifying concealed information, analysing communications and interpreting forensic evidence to support an investigation.
+
+## Outcome
+
+The investigation involved analysing 3 forensic evidence sources: a Windows 11 computer, a USB drive and an Android device. The examination identified deleted files, suspicious communications, concealed information within images and relevant system artefacts. Evidence was used to reconstruct activities and develop a timeline of events, highlighting inconsistencies and supporting further investigation.
+
+## Project Images
+
+### Forensic Examination
+[Add screenshot of Magnet AXIOM examination]
+
+### Evidence Analysis
+[Add screenshot of recovered or analysed artefacts]
+
+### Timeline Reconstruction
+[Add screenshot of forensic timeline]
+
+### Deleted File Investigation
+[Add screenshot of deleted file analysis]
