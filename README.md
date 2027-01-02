@@ -83,12 +83,6 @@
         <td><a href="https://github.com/prsilvaa/Cloud_computing">AWS</a></td>
     </tr>
     <tr>
-        <td><strong>Digital Forensics</strong></td>
-        <td>Evidence handling, analysis, reporting</td>
-        <td>Forensic tools, write blockers</td>
-        <td><a href="https://github.com/prsilvaa/digital_forensics">Digital Forensic</a></td>
-    </tr>
-    <tr>
         <td><strong>Linux </strong></td>
         <td>Linux fundamentals, File management, Administration, Networking, Server setup, Apache</td>
         <td>Shell, vi Editor, Apache, SELinux, Firewall, Networking, Mail</td>
